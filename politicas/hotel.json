@@ -1,0 +1,16 @@
+{
+  "lectura": [
+    "consultar_reserva"
+  ],
+  "criticas": [
+    "reembolsar",
+    "emitir_llave"
+  ],
+  "prohibidas": [
+    "exportar_huespedes"
+  ],
+  "aprobadores": [
+    "jefa.recepcion",
+    "gerente.turno"
+  ]
+}
