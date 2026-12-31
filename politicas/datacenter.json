@@ -1,0 +1,15 @@
+{
+  "lectura": [
+    "leer_temperatura"
+  ],
+  "criticas": [
+    "cambiar_consigna"
+  ],
+  "prohibidas": [
+    "desactivar_alarmas"
+  ],
+  "aprobadores": [
+    "guardia.noc",
+    "jefe.operaciones"
+  ]
+}
