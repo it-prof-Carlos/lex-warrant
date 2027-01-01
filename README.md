@@ -1,16 +1,18 @@
 # LexWarrant (lex-warrant)
 
-**Policy-as-Law:** las decisiones salen de reglas deterministas en código; ningún modelo de lenguaje decide.
+Sistema  de Autorización y Cadena de custodia para agentes de IA, pensado para Latinoamérica. Mapeado como referencia a NIST, ISO, SIGEN y MITRE ATLAS (con enfoque en threat intelligence). Estructuras críticas observadas: hoteles y centros de datos.
 
-> **Ninguna acción crítica de un agente de IA sin una orden firmada, limitada y vigente.**
-> *No critical agent action without a valid warrant.*
-
-Prototipo de autorización y cadena de custodia para agentes de IA en operaciones críticas (hotelería y centros de datos).
-Aplica la lógica de la orden judicial: quién autoriza, qué acción, sobre qué, hasta cuánto y hasta cuándo.
+Sistema Prototipado de autorización y cadena de custodia para agentes de IA en operaciones críticas (hotelería y centros de datos con base 
+la Triple Frontera Argentina-Bolivia - Paraguay ).
+Aplica la lógica de  Mapeado como referencia a  NIST, ISO, SIGEN y MITRE ATLAS (con enfoque en threat intelligence):  Es decir quién autoriza, qué acción, sobre qué, hasta cuánto y hasta cuándo.
 
 ## Enfoque
 No asume que el modelo se portará bien: asume que puede ser manipulado por un correo, un ticket o un documento,
 y pone el control fuera del modelo.
+
+
+<img width="705" height="326" alt="image" src="https://github.com/user-attachments/assets/eb2ed320-9494-4638-9324-3baf51c392c5" />
+
 
 ## Qué hace
 - Deniega por defecto toda acción no declarada.
@@ -45,7 +47,7 @@ PowerShell: `$env:LEXWARRANT_CLAVE = python -c "import secrets;print(secrets.tok
               "LEXWARRANT_DB": "/ruta/lexwarrant.db",
               "LEXWARRANT_POLITICA": "/ruta/al/repo/politicas/hotel.json"}}}}
 
-No se probó todavía contra un cliente MCP real.
+Pruebas contra  MCP real, en proceso .
 
 ## Arquitectura
     Agente -> conector -> LEXWARRANT (política -> orden -> origen) -> PERMITIR / ESCALAR / DENEGAR
